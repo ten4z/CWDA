@@ -8,10 +8,12 @@ from kivy.uix.button import Button
 from kivy.uix.popup import Popup
 from kivy.lang.builder import Builder 
 from kivy.core.window import Window
+from  kivy.uix.image import Image
 
 import scripts.unidades as unidades
 
 Builder.load_file("gui/principal.kv")
+
 
 class Sc_Login(Screen):
 	def __init__(self, **kwargs):

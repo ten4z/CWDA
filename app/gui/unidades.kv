@@ -21,24 +21,41 @@
 		size_hint_y: 1
 		BoxLayout:
 			orientation: 'vertical'
-			BoxLayout:				
-				orientation: "horizontal"
-				size_hint_y: 0.1				
-				Label: 
-					text: "Revisão do ensino fundamental"
-					halign: "center"
-					bold: True
+
 			BoxLayout:
-				adaptive_height: True
-				orientation: "horizontal"
-				size_hint_y: 0.1				
-				TextInput:
-					id: campo_busca
-					hint_text: 'Buscar Exercício'
-					on_text: root.buscar_exercicio(campo_busca.text, True)
+				orientation: 'vertical'
+				size_hint_y: 0.2
+
+				BoxLayout:				
+					orientation: "vertical"
+					size_hint_x: 0.8				
+					Label: 
+						text: "Revisão do ensino fundamental"
+						font_size: "25sp"
+						text_size: self.size
+						halign: 'center'
+						valign: 'center'						
+						size: self.texture_size
+						bold: True
+
+			BoxLayout:
+				orientation: 'vertical'
+				size_hint_y: 0.1
+				BoxLayout:
+					adaptive_height: True
+					orientation: "horizontal"					
+					Image:
+						source: "data/aplicacao/icon-texture-lupa.png"
+						size_hint_x: 0.1
+						height: 28
+						color: .33, .65, .93, 1													
+					TextInput:
+						id: campo_busca
+						hint_text: 'Buscar Exercício'
+						on_text: root.buscar_exercicio(campo_busca.text, True)
 			BoxLayout:				
 				orientation: "vertical"
-				size_hint_y: 0.7
+				size_hint_y: 0.6
 				RecycleView:
 					id: rv
 					key_viewclass: 'viewclass'
